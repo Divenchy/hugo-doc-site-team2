@@ -1,0 +1,4 @@
+baseURL = 'https://team2-tamu-lifestyle-general-health-app.com/'
+languageCode = 'en-us'
+title = 'Lifestyle General Health App Documentation'
+theme = 'blowfish'
