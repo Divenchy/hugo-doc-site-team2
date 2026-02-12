@@ -10,6 +10,22 @@
 # overridden by providing a weight value. The menu will then be
 # ordered by weight from lowest to highest.
 
+[[main]]
+ name = "UI"
+ pageRef = "ui"
+ weight = 10
+
+[[main]]
+ name = "Components"
+ parent = "UI"
+ pageRef = "ui_components"
+ weight = 10
+
+[[main]]
+ name = "Database"
+ pageRef = "database"
+ weight = 10
+
 #[[main]]
 #  name = "Blog"
 #  pageRef = "posts"
