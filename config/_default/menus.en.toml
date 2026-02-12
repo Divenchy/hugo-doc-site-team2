@@ -12,13 +12,13 @@
 
 [[main]]
  name = "UI"
- pageRef = "ui"
+ pageRef = "ui/_index.md"
  weight = 10
 
 [[main]]
  name = "Components"
  parent = "UI"
- pageRef = "ui_components"
+ pageRef = "ui/components"
  weight = 10
 
 [[main]]
