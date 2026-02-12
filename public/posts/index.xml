@@ -1,19 +1,23 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Posts on Lifestyle General Health App Documentation</title>
+    <title>Posts on Blowfish</title>
     <link>http://localhost:1313/posts/</link>
-    <description>Recent content in Posts on Lifestyle General Health App Documentation</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <lastBuildDate>Wed, 11 Feb 2026 08:26:35 -0600</lastBuildDate>
-    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <description>Recent content in Posts on Blowfish</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 </copyright>
+    <lastBuildDate>Wed, 11 Feb 2026 08:26:35 -0600</lastBuildDate><atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    
     <item>
       <title>Home</title>
       <link>http://localhost:1313/posts/home/</link>
       <pubDate>Wed, 11 Feb 2026 08:26:35 -0600</pubDate>
+      
       <guid>http://localhost:1313/posts/home/</guid>
-      <description>&lt;h1 id=&#34;welcome&#34;&gt;Welcome&lt;/h1&gt;&#xA;&lt;p&gt;This is a static site for documenting &lt;strong&gt;features&lt;/strong&gt;, &lt;strong&gt;style guides&lt;/strong&gt;, and &lt;em&gt;implementations&lt;/em&gt; of the Lifestyle General Health App&lt;/p&gt;&#xA;&lt;p&gt;This site is generated using &lt;a href=&#34;https://gohugo.io&#34;&gt;Hugo&lt;/a&gt;.&lt;/p&gt;</description>
+      <description></description>
+      
     </item>
+    
   </channel>
 </rss>
