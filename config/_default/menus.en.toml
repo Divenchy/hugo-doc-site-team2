@@ -11,9 +11,20 @@
 # ordered by weight from lowest to highest.
 
 [[main]]
+name = "Project"
+pageRef = "project/_index.md"
+weight = 1
+
+[[main]]
+name= "Tech Stack"
+parent = "Project"
+pageRef = "project/tech_stack.md"
+weight = 10
+
+[[main]]
  name = "UI"
  pageRef = "ui/_index.md"
- weight = 10
+ weight = 1
 
 [[main]]
  name = "Components"
@@ -24,7 +35,7 @@
 [[main]]
  name = "Database"
  pageRef = "database"
- weight = 10
+ weight = 1
 
 #[[main]]
 #  name = "Blog"

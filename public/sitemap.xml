@@ -9,6 +9,21 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>http://localhost:1313/project/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/database/user_profiles/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/project/tech_stack/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/ui/components/</loc>
     <lastmod>2026-02-11T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
