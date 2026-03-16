@@ -37,6 +37,11 @@ weight = 10
  pageRef = "database"
  weight = 1
 
+[[main]]
+ name = "Ollama"
+ pageRef = "local-llm/_index.md"
+ weight = 5
+
 #[[main]]
 #  name = "Blog"
 #  pageRef = "posts"
